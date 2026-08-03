@@ -21,7 +21,7 @@ dependencies = [
     "opencv-python>=4.8.0",  # For proactive OCR image processing
     # OCR processing (rapidocr requires numpy)
     "rapidocr-onnxruntime",
-    "numpy>=2.4.2",
+    "numpy>=2.5.1",
     # Audio processing (for ASR WebSocket stream)
     "websockets>=16.0",      # WebSocket 客户端（用于连接 WhisperLiveKit 服务器）
     "python-socks>=2.0.0",   # SOCKS 代理支持（websockets 库的可选依赖）
