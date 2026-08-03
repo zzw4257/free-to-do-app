@@ -52,7 +52,7 @@ dependencies = [
     # Tavily API for web search
     "tavily-python>=0.7.0",
     # Configuration management with hot reload support (includes yaml support)
-    "dynaconf[yaml]>=3.2.0",
+    "dynaconf[yaml]>=3.3.4",
     # Logging
     "loguru>=0.7.3",
     # Observability (Phoenix + OpenInference)

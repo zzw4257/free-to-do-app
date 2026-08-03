@@ -25,7 +25,7 @@ dashscope>=1.17.0
 agno>=2.4.1
 ddgs>=8.0.0
 tavily-python>=0.5.0
-dynaconf[yaml]>=3.2.0
+dynaconf[yaml]>=3.3.4
 loguru>=0.7.3
 pyobjc-framework-Cocoa>=9.0; sys_platform == "darwin"
 pyobjc-framework-Quartz>=9.0; sys_platform == "darwin"
